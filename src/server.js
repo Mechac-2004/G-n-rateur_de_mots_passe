@@ -16,13 +16,13 @@ longueurInput.addEventListener("input", () => {
   longueurLabel.textContent = `${longueurInput.value} caractères`;
 });
 
-function calculerForce(mdp) {
+function calculerForce(motDePasse) {
   let score = 0;
-  if (mdp.length >= 8) score += 20;
-  if (/[A-Z]/.test(mdp)) score += 20;
-  if (/[a-z]/.test(mdp)) score += 20;
-  if (/[0-9]/.test(mdp)) score += 20;
-  if (/[^A-Za-z0-9]/.test(mdp)) score += 20;
+  if (motDePasse.length >= 8) score += 20;
+  if (/[A-Z]/.test(motDePasse)) score += 20;
+  if (/[a-z]/.test(motDePasse)) score += 20;
+  if (/[0-9]/.test(motDePasse)) score += 20;
+  if (/[^A-Za-z0-9]/.test(motDePasse)) score += 20;
   return score;
 }
 
